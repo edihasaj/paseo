@@ -124,10 +124,10 @@
     "@types/ws": "^8.5.14",
     "@typescript/native-preview": "7.0.0-dev.20260423.1",
     "@vercel/nft": "^1.5.0",
-    "concurrently": "^9.2.1",
+    "concurrently": "^9.2.2",
     "cross-env": "^10.1.0",
     "get-port-cli": "^3.0.0",
-    "js-yaml": "^4.1.1",
+    "js-yaml": "^4.3.2",
     "knip": "^5.82.1",
     "lefthook": "^2.1.6",
     "oxfmt": "0.46.0",
@@ -136,15 +136,30 @@
     "patch-package": "^8.0.1",
     "playwright": "^1.56.1",
     "typescript": "^5.9.3",
-    "ws": "^8.20.0"
+    "ws": "^8.23.0"
   },
   "overrides": {
     "@codemirror/language": "6.12.4",
     "@codemirror/view": "6.43.6",
+    "cross-spawn@7": "^7.1.2",
+    "decode-uri-component": "^0.5.1",
     "lightningcss": "1.30.1",
+    "node-forge": "^1.4.6",
+    "parse5": "^8.1.1",
+    "postcss@8": "^8.5.31",
     "react": "19.1.0",
     "react-dom": "19.1.0",
+    "react-native-markdown-display": {
+      "markdown-it": "^15.0.3"
+    },
     "react-native-reanimated": "4.3.1",
-    "react-native-worklets": "0.8.3"
+    "react-native-worklets": "0.8.3",
+    "sharp@0.34": "0.35.5",
+    "tar": "^7.5.24",
+    "tinypool": "^2.1.2",
+    "undici@7": "^7.29.1",
+    "uuid": "^11.1.1",
+    "ws@8": "$ws",
+    "zod": "4.6.6"
   }
 }

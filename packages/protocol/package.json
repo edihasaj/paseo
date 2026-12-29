@@ -31,12 +31,12 @@
     "pretest": "npm run generate:validators"
   },
   "dependencies": {
-    "zod": "^4.4.3"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^20.9.0",
     "typescript": "^5.2.2",
-    "vitest": "^4.1.6",
+    "vitest": "^4.1.12",
     "zod-aot": "0.20.4"
   }
 }
